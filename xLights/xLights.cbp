@@ -89,8 +89,9 @@
 				<Option compiler="gcc" />
 				<Option projectLinkerOptionsRelation="2" />
 				<Compiler>
-					<Add option="-O2" />
+					<Add option="-O3" />
 					<Add option="-ffast-math" />
+					<Add option="-flto=auto" />
 					<Add option="-Wall" />
 					<Add option="-std=gnu++20" />
 					<Add option="`wx-config --version=3.3 --cflags`" />
@@ -131,6 +132,8 @@
 					<Add directory="../dependencies/liquidfun/liquidfun/Box2D" />
 				</Compiler>
 				<Linker>
+					<Add option="-O3" />
+					<Add option="-flto=auto" />
 					<Add option="-lGL -lGLU -lglut -ldl -lX11 -lEGL -lcurl" />
 					<Add option="`pkg-config --libs libavformat libavcodec libavutil libavfilter libswresample libswscale`" />
 					<Add option="`sdl2-config --libs`" />
